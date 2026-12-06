@@ -19,6 +19,11 @@
       nav.querySelectorAll('.mobile-menu a').forEach(a => a.addEventListener('click', () => {
         nav.classList.remove('open'); btn.setAttribute('aria-expanded', 'false');
       }));
+      const tg = nav.querySelector('.m-toggle');
+      if (tg) tg.addEventListener('click', () => {
+        const g = tg.parentElement, o = g.classList.toggle('open');
+        tg.setAttribute('aria-expanded', o);
+      });
       addEventListener('keydown', e => { if (e.key === 'Escape'){ nav.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); } });
     }
   }
