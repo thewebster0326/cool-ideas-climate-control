@@ -65,7 +65,7 @@ em.s{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-
 .link-arrow svg,.tags .more svg{width:16px;height:16px;flex:none}
 .mobile-menu .btn{justify-content:center;margin-top:.5rem;width:100%}
 .nav.open .mobile-menu{display:block}
-@media (max-width:960px){
+@media (max-width:1040px){
   .nav ul,.nav .actions .btn{display:none}
   .menu-btn{display:grid}
   .nav .logo img{height:25px}
