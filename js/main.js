@@ -28,6 +28,24 @@
     }
   }
 
+
+  // frost sparkle trail behind the ice cursor (mouse only, not for reduced motion)
+  if (!reduce && matchMedia('(hover:hover) and (pointer:fine)').matches){
+    let last = 0, lx = 0, ly = 0;
+    addEventListener('pointermove', e => {
+      const now = performance.now(), d = Math.hypot(e.clientX - lx, e.clientY - ly);
+      if (now - last < 45 || d < 14) return;
+      last = now; lx = e.clientX; ly = e.clientY;
+      const dot = document.createElement('span');
+      dot.className = 'frost-dot';
+      dot.style.left = e.clientX + 'px'; dot.style.top = e.clientY + 'px';
+      dot.style.setProperty('--dx', ((Math.random() - .5) * 24).toFixed(1) + 'px');
+      dot.style.setProperty('--dy', (8 + Math.random() * 16).toFixed(1) + 'px');
+      document.body.appendChild(dot);
+      dot.addEventListener('animationend', () => dot.remove());
+    }, { passive: true });
+  }
+
   // reveal on scroll
   const io = new IntersectionObserver(es => es.forEach(e => {
     if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
