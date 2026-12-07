@@ -95,7 +95,7 @@
         d.area.trim() && `Area: ${d.area.trim()}`,
         d.msg.trim() && `Details: ${d.msg.trim()}`
       ].filter(Boolean).join('\n');
-      window.open('https://wa.me/27815084333?text=' + encodeURIComponent(text), '_blank', 'noopener');
+      window.open('https://wa.me/27753190918?text=' + encodeURIComponent(text), '_blank', 'noopener');
     });
   }
 })();

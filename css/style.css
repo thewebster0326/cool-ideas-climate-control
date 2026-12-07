@@ -354,3 +354,8 @@ footer{background:var(--ink);color:#a9c6d6;padding:clamp(3.5rem,7vw,5rem) 0 2rem
 /* ---------- map ---------- */
 .map{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid #fff;aspect-ratio:16/7;min-height:320px;background:var(--ice-100)}
 .map iframe{display:block;width:100%;height:100%;border:0}
+
+/* designer credit (kept clear of the WhatsApp button) */
+.legal{padding-right:80px}
+.legal .credit a{color:#a9d9f2;font-weight:700;transition:color .2s}
+.legal .credit a:hover{color:#fff}
